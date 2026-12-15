@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/ai-advisor",
+    "crates/windows-backend",
+    "crates/cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["App Firewall Contributors"]
+rust-version = "1.83"
+
+[workspace.dependencies]
+# Pinned for Rust 1.83 toolchain in this environment.
+serde = { version = "=1.0.217", features = ["derive"] }
+serde_json = "=1.0.138"
+thiserror = "=2.0.11"
+uuid = { version = "=1.11.1", features = ["v4", "serde"] }
+chrono = { version = "=0.4.39", features = ["serde"] }
+sha2 = "=0.10.8"
+hex = "=0.4.3"
+clap = { version = "=4.5.27", features = ["derive"] }
+rusqlite = { version = "=0.32.1", features = ["bundled"] }
+tracing = "=0.1.41"
+tracing-subscriber = { version = "=0.3.19", features = ["env-filter"] }
+tempfile = "=3.16.0"
+afw-core = { path = "crates/core" }
+afw-ai-advisor = { path = "crates/ai-advisor" }
+afw-windows-backend = { path = "crates/windows-backend" }

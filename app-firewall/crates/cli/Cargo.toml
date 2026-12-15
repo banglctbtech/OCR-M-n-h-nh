@@ -1,0 +1,23 @@
+[package]
+name = "afw-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI frontend for the per-application firewall (tray/Tauri-ready)"
+
+[[bin]]
+name = "afw"
+path = "src/main.rs"
+
+[dependencies]
+afw-core = { workspace = true }
+afw-ai-advisor = { workspace = true }
+afw-windows-backend = { workspace = true }
+clap = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
